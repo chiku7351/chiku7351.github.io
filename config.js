@@ -19,6 +19,20 @@ window.PORTFOLIO_CONFIG = {
 
   demoReels: [
     {
+      id: "finance-motion",
+      title: "Finance & Wealth Motion-Card Reel",
+      niche: "Finance / Podcasts / Coaching",
+      language: "Hindi + English",
+      duration: "22s • 1080×1920",
+      videoSrc: "./assets/demos/finance_sample.mp4",
+      posterSrc: "./assets/demos/finance_poster.jpg",
+      highlights: [
+        "Animated 50/30/20 & compounding charts",
+        "Devanagari Hindi + English hook cards",
+        "Studio-equalized AI voiceover & UI SFX"
+      ]
+    },
+    {
       id: "motion-ui",
       title: "Motion UI & Kinetic Storytelling Reel",
       niche: "Storytelling / Edutainment",
@@ -44,20 +58,6 @@ window.PORTFOLIO_CONFIG = {
         "Natural Hindi neural voiceover",
         "Word-timed high-contrast yellow subtitles",
         "Ready for Reels, Shorts & Facebook Reels"
-      ]
-    },
-    {
-      id: "psych-facts",
-      title: "Psychology Micro-Hook Short",
-      niche: "Self-Growth / Creator Niche",
-      language: "Hindi Captioned",
-      duration: "35s • 1080×1920",
-      videoSrc: "./assets/demos/psych_facts.mp4",
-      posterSrc: "./assets/demos/psych_poster.jpg",
-      highlights: [
-        "3-second retention hook script",
-        "Clean minimalist visual framing",
-        "Ideal for daily faceless channel scaling"
       ]
     }
   ],
