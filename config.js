@@ -12,7 +12,7 @@ window.PORTFOLIO_CONFIG = {
     "I help creators, educators, and growing brands turn raw ideas into scroll-stopping vertical videos, culturally accurate Hindi/English copy, and publication-ready PDFs — delivered in 24–48 hours.",
   whatsappNumber: "919563387478", // Country code + digits (no + or spaces)
   email: "ak3701071@gmail.com",
-  fiverrUrl: "#contact", // Replace with your Fiverr profile link once live
+  fiverrUrl: "https://www.fiverr.com/chiku7351",
   upworkUrl: "#contact", // Replace with your Upwork profile link once live
   linkedinUrl: "#contact", // Replace with your LinkedIn profile link
   defaultCurrency: "INR", // "INR" or "USD"
